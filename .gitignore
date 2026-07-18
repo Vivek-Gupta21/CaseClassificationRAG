@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+data/
+qdrant_db/
+commands
+create_eval_data.py
+*.ipynb
+build/
+dist/
+*.egg-info/
+.eggs/
+eggs/
+.DS_Store
